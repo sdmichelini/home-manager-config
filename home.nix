@@ -9,6 +9,7 @@
 
   home.packages = with pkgs; [
     awscli2
+    gh
     pixi
     uv
     nerd-fonts.jetbrains-mono
