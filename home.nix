@@ -51,7 +51,7 @@
       hm = "cd ~/.config/home-manager && nix run github:nix-community/home-manager -- switch --flake .#sdmichelini";
     };
 
-    initExtra = ''
+    initContent = ''
        # Fix PATH order on macOS - put Nix paths first
        export PATH="$HOME/.local/bin:$PATH"
        export PATH="$HOME/.nix-profile/bin:/nix/var/nix/profiles/default/bin:$PATH"
