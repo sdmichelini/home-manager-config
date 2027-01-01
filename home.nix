@@ -64,6 +64,9 @@
     defaultEditor = true;
     viAlias = true;
     vimAlias = true;
+    # Preserve legacy defaults explicitly (silences stateVersion deprecation warnings)
+    withRuby = true;
+    withPython3 = true;
 
     plugins = with pkgs.vimPlugins; [
       editorconfig-vim
@@ -130,7 +133,7 @@
       set nowrap
     '';
 
-    extraLuaConfig = builtins.readFile ./nvim/init.lua;
+    initLua = builtins.readFile ./nvim/init.lua;
   };
 
 
